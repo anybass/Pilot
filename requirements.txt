@@ -32,7 +32,7 @@ click==8.1.7
     #   functions-framework
 cloudevents==1.11.0
     # via functions-framework
-configparser==7.1.0
+configparser==7.2.0
     # via -r requirements.in
 deprecation==2.1.0
     # via cloudevents
