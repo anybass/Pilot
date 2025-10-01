@@ -17,7 +17,7 @@ bandit==1.8.0
     # via
     #   -r requirements.in
     #   flake8-bandit
-black==24.10.0
+black==25.9.0
     # via -r requirements.in
 blinker==1.9.0
     # via flask
@@ -125,6 +125,8 @@ pygments==2.18.0
     # via rich
 pylint==3.3.2
     # via -r requirements.in
+pytokens==0.1.10
+    # via black
 pyupgrade==3.19.0
     # via -r requirements.in
 pyyaml==6.0.2
